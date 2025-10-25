@@ -1,5 +1,6 @@
 import React from 'react'
 import NavBar from './components/NavBar'
+import ButtonBar from './components/ButtonBar'
 
 function App() {
   return (
@@ -7,6 +8,9 @@ function App() {
       <header>
         <NavBar/>
       </header>
+      <main className='relative'>
+        <ButtonBar/>
+      </main>
     </div>
   )
 }
