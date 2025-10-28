@@ -3,6 +3,8 @@ import NavBar from './components/NavBar'
 import ButtonBar from './components/ButtonBar'
 import Hero from './components/Hero'
 import Solution from './components/Solution'
+import Job from './components/Job'
+import Footer from './components/Footer'
 
 function App() {
   return (
@@ -11,10 +13,12 @@ function App() {
         <NavBar />
       </header>
       <main className='relative'>
-        <ButtonBar />
+        
         <Hero />
         <Solution />
- 
+        <Job/>  
+        <Footer/>
+        <ButtonBar />
       </main>
     </div>
   )
